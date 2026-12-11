@@ -1,5 +1,7 @@
 # The Instagram agent skill
 
+> **UltiMedia v2 candidate:** Start with [instagram-agent](skills/instagram-agent/SKILL.md) for portable, draft-first orchestration. See [audit](docs/UNIVERSAL-SKILL-AUDIT.md), [installation and validation](docs/INSTALL-AND-VALIDATE.md), and [changelog](CHANGELOG.md). Original MIT attribution remains intact. Legacy performance and writing scores are heuristics; do not automatically run the legacy Unicode-mutating humanizer. Native and cross-agent tests remain pending. The original material below is retained for compatibility.
+
 Thirteen Claude skills that run an Instagram account. Free, MIT, no signup, no
 API key, nothing to connect.
 
